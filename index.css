@@ -1591,9 +1591,9 @@ body:not(.no-js) .container_main .fading-up {
 
 .about_lead_two_line {
   display: -webkit-box;
-  -webkit-line-clamp: 2;
+  /* -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
-  overflow: hidden;
+  overflow: hidden; */
   max-width: 78ch;
   margin-left: auto;
   margin-right: auto;
